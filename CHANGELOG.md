@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.0](https://github.com/Emerging-Patterns/ezimg/compare/v1.5.0...v1.6.0) (2026-12-25)
+
+
+### Bug Fixes
+
+* **lint:** bolt 1.88.0, shorter ez.toml ([#98](https://github.com/Emerging-Patterns/ezimg/issues/98)) ([c3ec549](https://github.com/Emerging-Patterns/ezimg/commit/c3ec54929ac69795bf51dc71184d05dc650ae075))
+
 ## [1.5.0](https://github.com/Emerging-Patterns/ezimg/compare/v1.4.0...v1.5.0) (2026-11-16)
 
 
