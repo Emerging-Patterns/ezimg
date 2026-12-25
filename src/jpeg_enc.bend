@@ -1038,12 +1038,10 @@ def encode.book.sink(book: Book) -> U32:
 
 # a frequency column divided by its quantisation steps, each rounded half away from zero
 def encode.quant8(oo: Oct, qq: Oct) -> Oct:
-  match oo:
-    case Oct{+f0, +f1, +f2, +f3, +f4, +f5, +f6, +f7}:
-      match qq:
-        case Oct{+q0, +q1, +q2, +q3, +q4, +q5, +q6, +q7}:
-          Oct{encode.qdiv(f0, q0), encode.qdiv(f1, q1), encode.qdiv(f2, q2), encode.qdiv(f3, q3), encode.qdiv(f4, q4),
-            encode.qdiv(f5, q5), encode.qdiv(f6, q6), encode.qdiv(f7, q7)}
+  Oct{+f0, +f1, +f2, +f3, +f4, +f5, +f6, +f7} = oo
+  Oct{+q0, +q1, +q2, +q3, +q4, +q5, +q6, +q7} = qq
+  Oct{encode.qdiv(f0, q0), encode.qdiv(f1, q1), encode.qdiv(f2, q2), encode.qdiv(f3, q3), encode.qdiv(f4, q4),
+    encode.qdiv(f5, q5), encode.qdiv(f6, q6), encode.qdiv(f7, q7)}
 
 # a table's columns, when no longer read
 def encode.qdrop(qs: List<&2, Oct>) -> U32:

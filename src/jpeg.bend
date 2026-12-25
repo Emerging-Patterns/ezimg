@@ -1154,12 +1154,10 @@ def decode.block.next.go(
   scan: Scan,
   tabs: Tabs
 ) -> Blk:
-  match adv:
-    case Adv{ctrl, +due, +expect}:
-      match ctrl:
-        case Ctrl{+ncomp, _bi, _mx, _my, _mcu, _rst}:
-          decode.block.of(decode.restart(bits, due, expect), ncomp, decode.preds.next(due, preds, comp, pred),
-            frame, scan, tabs)
+  Adv{ctrl, +due, +expect} = adv
+  Ctrl{+ncomp, _bi, _mx, _my, _mcu, _rst} = ctrl
+  decode.block.of(decode.restart(bits, due, expect), ncomp, decode.preds.next(due, preds, comp, pred),
+    frame, scan, tabs)
 
 def decode.block.next(
   bits: Bits,
