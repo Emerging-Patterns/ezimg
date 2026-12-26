@@ -4,19 +4,22 @@ Images for [Bend 2](https://github.com/bendlang/bend).
 
 ## Install
 
-ezimg is built and checked on bend 2.0.38.
+ezimg is built and checked on the Bend [flake.nix](flake.nix) pins.
 
 With [Bend](https://github.com/bendlang/bend) alone there is no install
 step: import ezimg by its hub name and `bend` fetches it from
-[the hub](https://hub.bend-lang.com) into `~/.bend/lib` on the first run.
-`emerging-ezimg@1.2.0.0` is ezimg v1.2.0:
+[the hub](https://hub.bend-lang.com) into `~/.bend/lib` on the first run:
 
+<!-- x-release-please-start-version -->
 ```
-import emerging-ezimg@1.2.0.0/main.bend as Img
+import emerging-ezimg@1.6.0.0/main.bend as Img
 ```
+<!-- x-release-please-end -->
 
-That name resolves to `0x57618559b9b26dd8415f821176a3e692`.
-To pin by content instead, import `0x57618559b9b26dd8415f821176a3e692/main.bend`.
+<!-- x-release-please-start-version -->
+To pin it by content instead, import `0x<hash>/main.bend`, with the hash
+<https://hub.bend-lang.com/name/emerging-ezimg@1.6.0.0> answers with.
+<!-- x-release-please-end -->
 
 Or with [ez](https://github.com/Emerging-Patterns/ez), which records the
 package in `ez.toml` (`ez init` makes one):
@@ -51,12 +54,14 @@ pixel helpers. `count` is the number of samples as a natural number (`w * h`
 for a well-formed raster), and every helper reaches sample `y * w + x` a row
 at a time, so no size or index wraps, whatever the sides.
 
+<!-- x-release-please-start-version -->
 ```
-import emerging-ezimg@1.2.0.0/main.bend as Img
+import emerging-ezimg@1.6.0.0/main.bend as Img
 
 def main() -> U32:
   Img.width(Img.raster(2, 3, [0, 1, 2, 3, 4, 5]))
 ```
+<!-- x-release-please-end -->
 
 ## Compliance
 
