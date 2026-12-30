@@ -1,3 +1,5 @@
+![ezimg](https://raw.githubusercontent.com/Emerging-Patterns/.github/main/assets/banners/ezimg.png)
+
 # ezimg
 
 PNG and JPEG decoding, encoding, and pixel raster helpers for [Bend 2](https://github.com/bendlang/bend).
