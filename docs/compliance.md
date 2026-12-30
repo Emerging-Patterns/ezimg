@@ -1,6 +1,6 @@
 # ezimg compliance
 
-[LAWS.bend](../LAWS.bend) lists every behavior `ezimg` guarantees against ISO/IEC 15948 / W3C PNG and ISO/IEC 10918-1 / ITU-T T.81 + JFIF (ITU-T T.871). Each law under [laws/](../laws/) is proved under [proofs/](../proofs/) (`bend PROOF.bend` prints `ALL PROOFS CHECK`). Design notes live in [docs/rfc/ezimg-spec.md](rfc/ezimg-spec.md).
+[LAWS.bend](../LAWS.bend) lists every behavior `ezimg` guarantees against ISO/IEC 15948 / W3C PNG and ISO/IEC 10918-1 / ITU-T T.81 + JFIF (ITU-T T.871). Each law under [laws/](../laws/) is proved under [proofs/](../proofs/) (`bend PROOF.bend` prints `ALL PROOFS CHECK`).
 
 ## Pixel format & safety
 
